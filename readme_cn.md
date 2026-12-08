@@ -205,6 +205,19 @@ B:
 
 ----
 
+# 通过Docker部署  
+
+大约138M  
+
+### 安装  
+
+1. 先下载代码，可以下载zip文件解压，也可以git clone。  
+2. 在命令行切换到目录中，运行命令`docker build -t onemanager .`构建。  
+3. 运行`docker run -d -p 8080:8080 -v /root/.config/OneManager/:/app/.data/ --name onemanager onemanager`启动docker。  
+4. 浏览器访问对应ip加8080端口。  
+
+----
+
 # 特性  
 
   下载时，由程序解析出直链，浏览器直接从微软Onedrive服务器下载文件，服务器只消耗与微软通信的少量流量。  
