@@ -168,6 +168,17 @@ End service
 
 ----
 
+# Deploy via Docker  
+138M  
+### How to Deploy  
+
+1. Download codes, by zip file or git clone.  
+2. cd into folder. Run command `docker build -t onemanager .` to build.  
+3. Start docker: `docker run -d -p 8080:8080 -v /root/.config/OneManager/:/app/.data/ --name onemanager onemanager`.
+4. visit ip:8080 to setup.  
+
+----
+
 # Features  
 
   When downloading files, the program produce a direct url, visitor download files from MS OFFICE via the direct url, the server expend a few bandwidth in produce.  
